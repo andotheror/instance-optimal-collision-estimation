@@ -1,0 +1,7 @@
+# The Price of Confidence in Instance-Optimal Collision Estimation
+
+[Paper](main.pdf) | [Paper page](https://mltheory.dev/p/the-price-of-confidence-in-instance-optimal-collision-estimation.html) | [DOI](https://doi.org/10.5281/zenodo.25847026)
+
+Two independent draws from an unknown discrete distribution p agree with probability s = ∑ᵢ pᵢ². How many samples are needed to estimate s to relative error ε with failure probability at most δ? Put L = log(1/δ) and v = ∑ᵢ pᵢ³ − s². We prove that on every instance the optimal expected number of draws is of order √L/(ε√s) + L/√(εs) + L/ε + Lv/(ε²s²). A single unbiased estimator attains this bound without knowing the support, s or v, and stays within the same budget with probability at least 1 − δ. At constant confidence this recovers the instance law of Adar. Raising confidence by independent repetitions can waste a factor of order 1/√ε. The algorithm measures the variance of a pilot histogram evaluated on fresh samples. A weighted quadratic estimate shows why the noise of this histogram costs only the first three terms. For the lower bound we mix perturbations within triples of atoms. All perturbations give the same change of collision probability, allowing a direct information bound even when the running time is controlled only under the original law.
+
+Keywords: collision probability, high confidence, distribution estimation, sample complexity, Renyi entropy, sequential estimation
